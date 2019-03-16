@@ -5,13 +5,21 @@ This project mainly monitors the heart rate, blood pressure, and body temperatur
 Materials:
 
 Arduino UNO 
+
 Breadboard 
+
 LCD board 
+
 Pulse sensor 
+
 LM 35 temperature sensor
+
 Push button
+
 LEDs
+
 Wi-Fi module 
+
 Buzzer 
 
 Difficulties:
