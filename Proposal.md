@@ -22,6 +22,8 @@ Wi-Fi module
 
 Buzzer 
 
+
+
 Difficulties:
 1. Utilization and communication between a smartphone and Arduino, maybe need building an app to realize the interaction of information. 
 2. Data acquisition during exercise and analysis data in a variety of situations to give correct feedback. 
