@@ -6,20 +6,13 @@ Materials:
 
 * Arduino UNO 
 * Breadboard 
-LCD board 
-
-Pulse sensor 
-
-LM 35 temperature sensor
-
-Push button
-
-LEDs
-
-Wi-Fi module 
-
-Buzzer 
-
+* LCD board 
+* Pulse sensor 
+* LM 35 temperature sensor
+* Push button
+* LEDs
+* Wi-Fi module 
+* Buzzer 
 
 
 Difficulties:
