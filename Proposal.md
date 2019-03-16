@@ -4,8 +4,8 @@ This project mainly monitors the heart rate, blood pressure, and body temperatur
 
 Materials:
 
-Arduino UNO 
-Breadboard 
+* Arduino UNO 
+* Breadboard 
 LCD board 
 
 Pulse sensor 
