@@ -1,1 +1,1 @@
-Welcome to the ECE-387-Final--Embedded-System wiki!
+Welcome to the ECE387 Arduino Heartrate Monitor wiki!
