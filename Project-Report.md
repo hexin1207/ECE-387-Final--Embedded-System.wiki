@@ -1,39 +1,38 @@
-**Video Demo Link:**
+# Heartrate Monitor System
 
-**Main Ideas:**
+### Video Demo Link:
 
-
-**How it Works:**
-
-
-**Circuit Diagram:**
+### Main Ideas:
 
 
-**Cost and Time Estimates:** 
-
-Arduino UNO:$15
-
-Pulse Sensor:$24.89
-
-LCD:$5.99
-
-0.96 Inch OLED: $6.99
-
-BME280 Temperature Sensor: 8.99
-
-ESP8266 WiFi module: $8.39
-
-Buzzer/LEDs/Button/Wires: $5
-
-TOTAL costs: 5.25
-
-Total time spent: 12 hours
+### How it Works:
 
 
-**Future Improvement:**
+### Circuit Diagram:
 
 
-**References:**
+
+### Cost and Time Estimates: 
+* Arduino UNO:$15
+* Pulse sensor:$24.89
+* LCD screen:$5.99
+* 0.96 Inch OLED: $6.99
+* LM35 temperature sensor: $1.5
+* ESP8266 WiFi module: $8.39
+* Buzzer/LEDs/Button/Wires: $5
+
+Total costs: $67.76
+
+Total time spent: 15 hours
+
+### Future Improvement:
+
+
+
+
+
+
+### References:
 
 https://pulsesensor.com/ 
 
