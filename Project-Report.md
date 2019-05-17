@@ -9,8 +9,8 @@ Under normal situations, people's heartbeat is between 60 and 100 beats per minu
 This heart rate monitor system mainly obtained analog data from a pulse sensor and a temperature sensor, then converted to digitally displayed on the LCD screen, also I add an OLED screen here to display cardiogram monitored in real time. The rest, I used two LEDs and a buzzer, when the whole system starts to monitor people's heartbeat, the buzzer will ring with the heartbeat frequency of people. And then the LED will flashes with people heartbeat frequency, since the heart rate during exercise is between 110 and 140 beats per minute, and the heart rate during quiet between 60 and 100 beats per minute, so I set the red LED flashes only when this number higher than 140 or lower than 60, and the green LED flashes only in the remaining cases. Finally, I used a button to control the beginning of the whole system, the entire system can only start working after the button is pressed. For the Web page part, I used an ESP8266 WiFi module connects to Arduino UNO board, and then transmit pulse sensor data and temperature sensor data to the network, then design a web page showing people's real-time heart rate and body temperature.
 
 ### Circuit Diagram:
+![](https://github.com/hexin1207/ECE-387-Final--Embedded-System/blob/master/2.PNG)
 
-!https://github.com/hexin1207/ECE-387-Final--Embedded-System/blob/master/2.PNG!
 
 
 
